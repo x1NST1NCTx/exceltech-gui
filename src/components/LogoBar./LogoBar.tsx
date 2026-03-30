@@ -38,20 +38,6 @@ const logos = [
 
 const tickerLogos = [...logos, ...logos];
 
-const WhiteToAlphaFilter = () => (
-    <svg style={{ position: 'absolute', width: 0, height: 0 }}>
-        <filter id="remove-white">
-            {/* This math converts high-brightness pixels (white) to 0 opacity */}
-            <feColorMatrix type="matrix" values="
-                1 0 0 0 0
-                0 1 0 0 0
-                0 0 1 0 0
-                -1 -1 -1 1 1"
-            />
-        </filter>
-    </svg>
-);
-
 export default function LogoBar() {
     return (
         <div className="logo-marquee-wrapper">
