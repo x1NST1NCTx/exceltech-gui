@@ -1,0 +1,146 @@
+.hero-page-root {
+    background: #004071;
+    /* Your Primary Navy */
+    min-height: auto;
+    position: relative;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.site-nav-links {
+    display: flex;
+    gap: 40px;
+    font-weight: 500;
+    color: #cbd5e0;
+    /* Soft grey for nav */
+}
+
+.site-nav-links span {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.site-nav-links span:hover {
+    color: #FF8C00;
+    /* Orange hover for nav */
+}
+
+/* Updated Button Styles */
+.btn-contact {
+    background: transparent;
+    border: 1.5px solid #FF8C00;
+    color: #FF8C00;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-contact:hover {
+    background: #FF8C00;
+    color: #ffffff;
+}
+
+.hero-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 20px;
+    display: grid;
+    z-index: 1;
+}
+
+.iso-badge {
+    background: rgba(255, 140, 0, 0.15);
+    /* Tinted orange badge */
+    color: #FF8C00;
+    /* Bold Orange text */
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    width: fit-content;
+    margin-bottom: 24px;
+    border: 1px solid rgba(255, 140, 0, 0.3);
+}
+
+.hero-title {
+    font-size: 4rem;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+}
+
+.text-gradient {
+    /* Gradient from Orange to a lighter Gold/Yellow */
+    background: linear-gradient(to right, #FF8C00, #FFA500);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-description {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: #cbd5e0;
+    /* Readable soft grey */
+    margin: 32px 0 48px;
+    max-width: 600px;
+}
+
+/* Primary Action: Solid Orange */
+.btn-primary {
+    background: #FF8C00;
+    color: white;
+    padding: 16px 36px;
+    border-radius: 8px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    margin-right: 20px;
+    box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 140, 0, 0.4);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #ffffff;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 16px 32px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+/* Updated Background Visual */
+.hero-visual {
+    position: absolute;
+    top: 0;
+    right: -10%;
+    width: 60%;
+    height: 100%;
+    z-index: -1;
+    /* Deep blue to subtle orange-tinted radial */
+    background: radial-gradient(circle at 70% 30%, rgba(255, 140, 0, 0.08) 0%, transparent 60%);
+    filter: blur(60px);
+}

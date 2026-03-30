@@ -1,0 +1,21 @@
+/* This ensures the website always fills 100% of the screen */
+:root {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  min-height: 100vh;
+  background-color: #000;
+  /* Force the "gap" to be black if it exists */
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
